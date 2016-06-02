@@ -2,6 +2,13 @@
 
 運用のTODOをまとめる予定
 
+## イベントやることに決めた
+
+* YYYYMMDD_event Slackチャンネルを作る
+    * プライベート
+    * event_pub詳細ページからアカウントをコピーアンドペースト
+* Wikiを立ち上げる
+
 ## 会場探しTODO
 
 （参考）<a href="http://qiita.com/crossnode/items/d719133261ec0349b89a" title="勉強会会場の探し方5つのコツ+α - Qiita" target="_blank">勉強会会場の探し方5つのコツ+α - Qiita</a>  
