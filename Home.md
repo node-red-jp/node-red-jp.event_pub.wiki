@@ -1,1 +1,8 @@
 Welcome to the node-red-jp.event_pub wiki!
+
+* 2016-06-28
+    * [2016/6/28火 「NodeRED×デバイス連携」](201606Event/Index)
+* 2016-01-15
+    * <a href="https://5abaad5c1deb5ae54a4f9745b4.doorkeeper.jp/events/35985" title="Node-REDデザインパターンのハンズオン - Node-RED User Group Japan | Doorkeeper" target="_blank">Node-REDデザインパターンのハンズオン</a>
+* 2015-11-27
+    * <a href="https://5abaad5c1deb5ae54a4f9745b4.doorkeeper.jp/events/34701" title="Node-RED Flow作成体験ハンズオン - Node-RED User Group Japan | Doorkeeper" target="_blank">Node-RED Flow作成体験ハンズオン</a>
