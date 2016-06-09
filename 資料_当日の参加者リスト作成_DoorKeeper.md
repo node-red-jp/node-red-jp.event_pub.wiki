@@ -8,9 +8,25 @@
 
 ![image](https://raw.githubusercontent.com/node-red-jp/node-red-jp.event_pub/master/wiki/vol1/image_20160610_005252_1.png)
 
+## イベント編集ボタンを押す
+
+![image](https://raw.githubusercontent.com/node-red-jp/node-red-jp.event_pub/master/wiki/vol1/image_20160610_005817_4.png)
+
+## 参加者ページへ行く
+
 ![image](https://raw.githubusercontent.com/node-red-jp/node-red-jp.event_pub/master/wiki/vol1/image_20160610_005311_2.png)
+
+## エクスポートボタンでダウンロード
 
 ![image](https://raw.githubusercontent.com/node-red-jp/node-red-jp.event_pub/master/wiki/vol1/image_20160610_005316_3.png)
 
-![image](https://raw.githubusercontent.com/node-red-jp/node-red-jp.event_pub/master/wiki/vol1/image_20160610_005817_4.png)
+## 印刷前
+
+* 会場提供の参加者もADDしておく
+
+## 印刷
+
+印刷します。
+
+
 
