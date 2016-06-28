@@ -1,5 +1,7 @@
 Welcome to the node-red-jp.event_pub wiki!
 
+* 2016-08
+    * [2016/8 「NodeRED×事例」](勉強会02_Index)
 * 2016-06-28
     * [2016/6/28火 「NodeRED×デバイス連携」](勉強会01_Index)
 * 2016-01-15
