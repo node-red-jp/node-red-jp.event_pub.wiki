@@ -1,5 +1,15 @@
 Welcome to the node-red-jp.event_pub wiki!
 
+* 2018-01-29
+    * 【好評増枠】Node-RED UG勉強会＆新年会 Vol.6「Node-RED x 2018」
+* 2017-12-26
+    * Node-RED UG勉強会 2017年末パーティ
+* 2017-10-12
+    * 【好評につき増席】「はじめてのNode-RED」出版記念イベント
+* 2017-08-17
+    * Node-REDのノードをつくるハンズオン
+* 2017-06-28
+    * Node-RED UG勉強会 Vol.5 「Node-RED x IoT」
 * 2017-03-24
     * [2017/3/24 「NodeRED×つかってみた！」](勉強会04_Index)
 * 2016-11-18
