@@ -1,5 +1,7 @@
 Welcome to the node-red-jp.event_pub wiki!
 
+* 2018-04-XX
+    * Node-RED UG勉強会 Vol.7「Node-RED x Connected」
 * 2018-01-29
     * 【好評増枠】Node-RED UG勉強会＆新年会 Vol.6「Node-RED x 2018」
 * 2017-12-26
